@@ -10,6 +10,7 @@ Base de trabalho da Dark School, de Alex Santos. Use este índice para retomar p
 | Pesquisa e referências do DarkAds / Project Six | [Registro de 24/11/2026](pesquisas/2026-11-24-darkads-project-six.md) |
 | NFC, planos e teste com lojistas | [Dark Tap](produtos/dark-tap.md) |
 | Agentes reutilizáveis | [Prompts](agentes/prompts.md) e [SDR de IA para venda de sites](agentes/sdr-ia-sites.md) |
+| Skills reutilizáveis no Codex | [Catálogo e instruções](agentes/skills/README.md) e skills instaladas em `.agents/skills/` |
 | Como entregar sites e registrar aprendizados | [Fluxos de trabalho](fluxos/README.md) e [piloto de SDR de IA](fluxos/piloto-sdr-ia-sites.md) |
 | Direção visual e botões | [Design](design/README.md) |
 | Framer, código e demos | [Sites](sites/README.md) |

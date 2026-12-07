@@ -1,0 +1,14 @@
+interface:
+  display_name: Dark School Sales Pages
+  short_description: Crie páginas de venda claras para a Dark School.
+  default_prompt: Use a skill Dark School Sales Pages para revisar esta oferta e criar
+    uma página de venda concisa.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
