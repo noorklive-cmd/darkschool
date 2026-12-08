@@ -7,6 +7,7 @@ Base de trabalho da Dark School, de Alex Santos. Use este índice para retomar p
 | Marca, serviços e prioridades | [Contexto](contexto/marca.md) |
 | Produtos e novas experiências | [Registro de 22/11/2026](pesquisas/2026-11-22-produtos.md) |
 | Oferta e status do DarkAds | [DarkAds](produtos/darkads.md) e [prévia em código](sites/darkads/README.md) |
+| Atendimento e orçamento de web design | [Ficha comercial Web-Design UI UX Pro Max](comercial/dark-ads-web-design-ui-ux-pro-max.md) |
 | Pesquisa e referências do DarkAds / Project Six | [Registro de 24/11/2026](pesquisas/2026-11-24-darkads-project-six.md) |
 | NFC, planos e teste com lojistas | [Dark Tap](produtos/dark-tap.md) |
 | Agentes reutilizáveis | [Prompts](agentes/prompts.md) e [SDR de IA para venda de sites](agentes/sdr-ia-sites.md) |
