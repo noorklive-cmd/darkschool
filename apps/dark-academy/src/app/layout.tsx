@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "JARVIS / MEGA BRAIN OS",
-  description: "Dark School operating console",
+  title: "ERIN OS — Private intelligence",
+  description: "Human direction. Autonomous execution.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
