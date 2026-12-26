@@ -7,7 +7,8 @@
     "studio": "remotion studio src/index.jsx",
     "render": "remotion render src/index.jsx",
     "validate": "node scripts/validate.mjs",
-    "series": "bash scripts/series.sh && bash scripts/master.sh"
+    "series": "bash scripts/series.sh && bash scripts/master.sh",
+    "parables": "bash scripts/series.sh Portao Farol && bash scripts/master.sh Portao Farol"
   },
   "keywords": [],
   "author": "",

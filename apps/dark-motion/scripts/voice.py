@@ -23,7 +23,7 @@ films = {
         "Essa é a sua oferta.",
     ],
 }
-data = {}
+data = json.loads(pathlib.Path("src/timing.json").read_text())
 pathlib.Path("public/series").mkdir(parents=True, exist_ok=True)
 for name, lines in films.items():
     rate = voice.config.sample_rate

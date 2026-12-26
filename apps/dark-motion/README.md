@@ -74,3 +74,24 @@ npm run series
 ```
 
 A síntese pode variar entre execuções. Confira os cortes, a largura das palavras e o movimento após mudanças no texto. A coreografia foi desenhada para sete frases em cada filme.
+
+## Parábolas ilustradas · III e IV
+
+Referência original indicada por Alex — [Reel de @alexdes1gner_](https://www.instagram.com/reel/DEvYJQ1xIwW/) ([link compartilhado](https://www.instagram.com/share/Eyu_emSdY)). Os quadros consultados orientaram o contraste, a continuidade do personagem e a legenda serifada central. Nenhum trecho do Reel foi incorporado. As duas gravuras foram geradas para estas histórias. O áudio do Reel não foi usado como modelo vocal.
+
+- O Portão usa a voz pm_santa, com pausas na conversa entre o rei e o guarda.
+- O Farol usa pf_dora, com uma pergunta dirigida a quem está começando um negócio.
+
+Execute `npm run parables` após a instalação descrita acima. Os arquivos finais ficam em out/master. O comando usa as vozes gravadas no repositório e não exige baixar os modelos.
+
+Para alterar o roteiro, edite scripts/parables.py. Cada item contém texto, velocidade e pausa em segundos. Os índices de corte em src/Parable.jsx acompanham as frases. A síntese local pode ser reproduzida em ambiente Python 3.12 com [Kokoro ONNX](https://github.com/thewh1teagle/kokoro-onnx).
+
+```bash
+python -m pip install kokoro-onnx==0.7.0
+mkdir -p out
+for file in kokoro-v1.0.int8.onnx voices-v1.0.bin; do
+  curl -fL "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$file" -o "out/$file"
+done
+python scripts/parables.py
+npm run parables
+```

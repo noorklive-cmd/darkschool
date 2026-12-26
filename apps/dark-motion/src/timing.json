@@ -78,5 +78,110 @@
       }
     ],
     "duration": 422
+  },
+  "Portao": {
+    "cues": [
+      {
+        "line": "Um rei colocou um guarda",
+        "start": 8,
+        "end": 45
+      },
+      {
+        "line": "na porta do castelo.",
+        "start": 46,
+        "end": 83
+      },
+      {
+        "line": "Toda noite, ele perguntava:",
+        "start": 93,
+        "end": 139
+      },
+      {
+        "line": "Quem tentou entrar?",
+        "start": 144,
+        "end": 184
+      },
+      {
+        "line": "Até que o guarda respondeu:",
+        "start": 197,
+        "end": 238
+      },
+      {
+        "line": "Majestade...",
+        "start": 244,
+        "end": 279
+      },
+      {
+        "line": "Quem abre o portão é o senhor.",
+        "start": 288,
+        "end": 337
+      },
+      {
+        "line": "E você?",
+        "start": 353,
+        "end": 374
+      },
+      {
+        "line": "O que deixa entrar na sua mente",
+        "start": 380,
+        "end": 431
+      },
+      {
+        "line": "antes de dormir?",
+        "start": 433,
+        "end": 467
+      }
+    ],
+    "duration": 513
+  },
+  "Farol": {
+    "cues": [
+      {
+        "line": "O barco estava à deriva.",
+        "start": 8,
+        "end": 46
+      },
+      {
+        "line": "O capitão acendeu outra lanterna.",
+        "start": 55,
+        "end": 107
+      },
+      {
+        "line": "Depois, mais uma.",
+        "start": 112,
+        "end": 147
+      },
+      {
+        "line": "O convés ficou lindo.",
+        "start": 158,
+        "end": 194
+      },
+      {
+        "line": "E o barco?",
+        "start": 203,
+        "end": 226
+      },
+      {
+        "line": "Continuou perdido.",
+        "start": 237,
+        "end": 272
+      },
+      {
+        "line": "Ontem, você passou três horas",
+        "start": 287,
+        "end": 333
+      },
+      {
+        "line": "escolhendo a cor da sua marca.",
+        "start": 334,
+        "end": 378
+      },
+      {
+        "line": "Com quantos clientes conversou?",
+        "start": 390,
+        "end": 439
+      }
+    ],
+    "duration": 485
   }
 }

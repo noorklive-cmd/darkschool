@@ -1,3 +1,4 @@
+import {Parable} from "./Parable";
 import {Series} from "./Series";
 import films from "./timing.json";
 import React from 'react';
@@ -49,7 +50,7 @@ export const Film=({template='discipline',lines})=>{
 function Root() {
   return <>
     {Object.entries(films).map(([name, data]) => (
-      <Composition key={name} id={name} component={Series}
+      <Composition key={name} id={name} component={["Portao","Farol"].includes(name) ? Parable : Series}
         width={1080} height={1920} fps={24}
         durationInFrames={data.duration} defaultProps={{name}} />
     ))}
