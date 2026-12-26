@@ -52,3 +52,25 @@ O executor de avaliação não disponibilizava Chromium do sistema; foi usado o 
 Os modelos strategy e orbital já renderizaram um quadro de teste (frame 45). Renderizar integralmente esses dois modelos, revisar tipografia com textos longos e, em seguida, adicionar narração autorizada e sincronização de áudio como etapa opcional. Não existe publicação automática nesta V1. Os vídeos de saída e node_modules ficam fora do Git.
 
 Assinatura da agência: **We design what moves business forward.**
+
+## Série narrada
+
+As composições Degrau (disciplina e psicologia) e Oferta (marketing e empreendedorismo) usam projeção ortográfica de sólidos, câmera animada e legendas por frase. As composições anteriores continuam disponíveis com os parâmetros originais.
+
+Com Node 24, FFmpeg, ffprobe e Chromium instalado em /usr/bin/chromium, execute `npm ci` e `npm run series` nesta pasta. Os MP4 finais e as legendas SRT ficam em out/master, com vídeo H.264 vertical a 24 fps e voz AAC normalizada. O script valida os tempos das frases, os fluxos de mídia e a decodificação integral. Os WAV e os tempos estão versionados para renderização offline após a instalação.
+
+### Regravar a voz
+
+Edite os roteiros em scripts/voice.py. Para sintetizar localmente com [Piper Faber pt_BR medium](https://huggingface.co/rhasspy/piper-voices/tree/main/pt/pt_BR/faber/medium), em um ambiente Python 3.12 separado, execute
+
+```bash
+python -m pip install piper-tts==1.9.2
+mkdir -p out
+for ext in onnx onnx.json; do
+  curl -fL "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/pt_BR-faber-medium.$ext" -o "out/voice.$ext"
+done
+python scripts/voice.py
+npm run series
+```
+
+A síntese pode variar entre execuções. Confira os cortes, a largura das palavras e o movimento após mudanças no texto. A coreografia foi desenhada para sete frases em cada filme.

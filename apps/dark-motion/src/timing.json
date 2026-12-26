@@ -1,0 +1,82 @@
+{
+  "Degrau": {
+    "cues": [
+      {
+        "line": "Você prometeu correr cinco quilômetros.",
+        "start": 6,
+        "end": 67
+      },
+      {
+        "line": "Mas nem saiu de casa.",
+        "start": 72,
+        "end": 116
+      },
+      {
+        "line": "Amanhã, mude a meta.",
+        "start": 121,
+        "end": 166
+      },
+      {
+        "line": "Calce o tênis.",
+        "start": 171,
+        "end": 206
+      },
+      {
+        "line": "Vá até a esquina.",
+        "start": 211,
+        "end": 244
+      },
+      {
+        "line": "Lá, decida se continua.",
+        "start": 249,
+        "end": 296
+      },
+      {
+        "line": "A disciplina começa antes do primeiro passo.",
+        "start": 301,
+        "end": 366
+      }
+    ],
+    "duration": 417
+  },
+  "Oferta": {
+    "cues": [
+      {
+        "line": "Seu cliente não quer uma planilha.",
+        "start": 6,
+        "end": 55
+      },
+      {
+        "line": "Ele quer saber uma coisa.",
+        "start": 60,
+        "end": 103
+      },
+      {
+        "line": "Posso contratar mais alguém?",
+        "start": 108,
+        "end": 150
+      },
+      {
+        "line": "Antes de criar outro produto,",
+        "start": 155,
+        "end": 205
+      },
+      {
+        "line": "escute a pergunta que ele repete.",
+        "start": 210,
+        "end": 264
+      },
+      {
+        "line": "Depois, mostre como você resolve.",
+        "start": 269,
+        "end": 329
+      },
+      {
+        "line": "Essa é a sua oferta.",
+        "start": 334,
+        "end": 371
+      }
+    ],
+    "duration": 422
+  }
+}

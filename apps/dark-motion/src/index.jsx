@@ -1,3 +1,5 @@
+import {Series} from "./Series";
+import films from "./timing.json";
 import React from 'react';
 import {AbsoluteFill, Composition, registerRoot, useCurrentFrame, interpolate, Easing} from 'remotion';
 
@@ -44,5 +46,18 @@ export const Film=({template='discipline',lines})=>{
  <div style={{position:'absolute',bottom:145,left:85,right:85,display:'flex',justifyContent:'space-between',fontSize:25,fontWeight:700,letterSpacing:2}}><span>ALEX DES1GNER</span><span>PRODUTOS INFINITOS.</span></div>
  </AbsoluteFill>
 };
-function Root(){return <>{Object.keys(scripts).map(template=><Composition key={template} id={template} component={Film} width={1080} height={1920} fps={FPS} durationInFrames={LENGTH} defaultProps={{template}}/>)}</>}
+function Root() {
+  return <>
+    {Object.entries(films).map(([name, data]) => (
+      <Composition key={name} id={name} component={Series}
+        width={1080} height={1920} fps={24}
+        durationInFrames={data.duration} defaultProps={{name}} />
+    ))}
+    {Object.keys(scripts).map(template => (
+      <Composition key={template} id={template} component={Film}
+        width={1080} height={1920} fps={FPS}
+        durationInFrames={LENGTH} defaultProps={{template}} />
+    ))}
+  </>;
+}
 registerRoot(Root);
