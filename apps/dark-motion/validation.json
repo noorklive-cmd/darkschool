@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "codec": "h264",
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "frames": 450,
+  "duration": 15,
+  "pixel_format": "yuv420p",
+  "audio": false,
+  "bytes": 2637050
+}
