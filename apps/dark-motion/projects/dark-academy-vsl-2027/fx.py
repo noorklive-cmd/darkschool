@@ -14,4 +14,9 @@ for i in [.08,3,3.89,4.65,5.28,5.8,6.21,7,10,12,14.4,16.8,18.5,20,22,25,28,29.6]
  if i in [7,12,20,25,28]:
   a+=.014*noise*n.exp(-abs(u)*8)
 a[(t>6.53)&(t<7)]=0
+import json
+for cue in json.load(open("timing.json"))["dark-academy-legendas"]["cues"]:
+ j=int(cue["start"]*r/30)
+ u=t[:7200]
+ a[j:j+7200]+=(.095*n.sin(6.283*(115*u-260*u*u))+.026*noise[j:j+7200])*n.exp(-32*u)
 write('effects.wav',r,(a*30000).astype('int16'))

@@ -7,12 +7,12 @@ r=v.config.sample_rate
 a=np.zeros(30*r)
 cues=[]
 for start,end,words in [
-(0,3,'Você passa por clientes|e nem percebe.'),
-(3,7,'E o pior?|Ainda espera|que encontrem você.'),
-(7,12,'Enquanto espera o algoritmo,|empresas no Instagram|precisam de um site.'),
+(0,3,'Quer uma renda extra?|Olhe pra sua rua.'),
+(3,7,'Você espera o algoritmo.|Mas já passou pela porta'),
+(7,12,'de um possível cliente.|Tem loja no Instagram|que ainda precisa de site.'),
 (12,20,'Com a Leadex,|escolha cidade e segmento.|Filtre empresas|sem site identificado.|Veja o mapa.|Chame pelo WhatsApp.'),
-(20,25,'Sem aparecer.|Sem gastar em anúncios.|A assinatura é paga.'),
-(25,30,'Conheça o lado oculto.|Faça o quiz.|Descubra seu plano.')]:
+(20,25,'Ofereça um site.|Sem gastar em anúncios.|A assinatura é paga.'),
+(25,30,'Abra a primeira porta.|Faça o quiz.|Descubra seu plano.')]:
  lines=words.split('|')
  parts=[]
  for s in lines:
