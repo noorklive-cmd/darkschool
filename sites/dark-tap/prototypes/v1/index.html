@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808"><meta name="description" content="Dark Tap by Dark School. Cartão NFC configurado sob medida para levar seus clientes ao destino certo.">
+<title>Dark Tap by Dark School — NFC sob medida</title>
+<style>:root{color-scheme:dark;--ink:#080808;--muted:#a7a6ae;--line:#ffffff20;--prism:linear-gradient(105deg,#0be1ef,#437dff 48%,#b739ed);--warm:linear-gradient(105deg,#8d37ef,#f219cf 52%,#ff9828);font-family:Inter,"Segoe UI",Arial,sans-serif;color:#f9f9fb;background:var(--ink);scroll-behavior:smooth}
+*{box-sizing:border-box}body{margin:0;font-size:16px}a{color:inherit;text-decoration:none}button,input{font:inherit}button{color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #17dcf6;outline-offset:4px}a,button{touch-action:manipulation}h1,h2,h3,p,ul,ol{margin:0}p{color:var(--muted);line-height:1.65}i[data-icon],#target-icon{display:inline-flex;flex:none;vertical-align:middle}svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.wrap{width:min(100% - 42px,1120px);margin:auto}.nav{position:fixed;z-index:10;top:12px;left:50%;width:min(100% - 24px,1168px);transform:translateX(-50%);display:flex;align-items:center;gap:9px;padding:10px 9px 10px 14px;border:1px solid var(--line);border-radius:19px;background:#08080ae8;backdrop-filter:blur(18px)}.brand{display:inline-flex;align-items:center;gap:10px;font:700 .84rem/1.45 ui-monospace,monospace;letter-spacing:.23em;flex:none}.brand i,.toggle,.tile-icon{display:grid;place-items:center;border:1px solid var(--line);background:#ffffff08;border-radius:14px}.brand i{width:27px;height:34px;border-radius:50%;font-size:13px}.nav-cta{margin-left:auto}.button{min-height:52px;display:inline-flex;align-items:center;justify-content:center;gap:11px;text-align:center;border-radius:999px;padding:0 24px;border:1px solid #ffffff30;background:#ffffff09;font-weight:650;transition:filter .2s,transform .2s,background-color .2s}.button:hover{transform:translateY(-2px);filter:brightness(1.15)}.button:active{transform:scale(.98)}.primary{color:#050511;background:var(--prism);box-shadow:0 10px 30px #e000b72a,inset 0 0 0 1px #ffffff24}.nav .button{min-height:46px;font-size:clamp(.73rem,3.3vw,.95rem);white-space:nowrap;padding:0 clamp(9px,4vw,24px)}.toggle{width:41px;height:42px;flex:none}.nav nav{position:absolute;top:calc(100% + 8px);left:0;right:0;display:none;padding:10px;border:1px solid var(--line);background:#101014;border-radius:16px}.nav nav.open{display:grid}.nav nav a{padding:12px;color:#ddd}.nav nav a:hover{color:#1fd9f4}
+.hero{position:relative;isolation:isolate}.intro{padding:104px 0 48px;min-height:min(760px,98svh);display:flex;flex-direction:column;justify-content:space-between;gap:46px}.eyebrow{font-size:.75rem;font-weight:650;letter-spacing:.22em;text-transform:uppercase;color:#c1c0c7}.spec p{margin:9px 0 15px}.spec small{display:flex;align-items:center;gap:9px;color:#aaa;font-family:monospace;letter-spacing:.14em}.spec b{width:7px;height:7px;background:#767680;border-radius:50%}.hero-copy{text-align:center;margin-inline:auto;max-width:790px}.hero-copy p{max-width:640px;margin:20px auto}.actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px}.hero-copy h1{font-size:clamp(2.5rem,8.8vw,6.6rem);line-height:.99;letter-spacing:-.06em}h2{font-size:clamp(2.05rem,6.8vw,4.1rem);line-height:1.05;letter-spacing:-.05em;margin:19px 0 23px;text-wrap:pretty}h3{font-size:1.22rem;letter-spacing:-.025em}em{font-style:normal;color:#51b9f9;background:var(--prism);background-size:140% 100%;background-position:var(--gradient-position,0%) 0;background-clip:text;-webkit-text-fill-color:transparent}.warm{color:#ea5aa5;background-image:var(--warm)}
+.demo-track{height:155svh;border-top:1px solid var(--line);scroll-margin-top:83px}.demo{position:sticky;top:83px;min-height:calc(100svh - 88px);display:grid;align-content:center;gap:12px;padding-block:12px}.demo h2{margin:11px 0;font-size:clamp(1.68rem,5.6vw,3.85rem)}.demo p{max-width:530px}.chips{padding:0;list-style:none;display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}.chips li,.choices button{border:1px solid var(--line);border-radius:999px;background:#ffffff08;padding:6px 10px;color:#c2c1c8;font-size:.82rem}.chips i{margin-right:4px}.scroll-hint{color:#a9a8af;font-family:monospace;font-weight:400}.scene{--p:0;position:relative;display:grid;place-items:center;min-height:230px;height:min(42svh,490px);isolation:isolate;perspective:900px}.aura,.signal{position:absolute;inset:0;z-index:-1;pointer-events:none}.aura{background:radial-gradient(ellipse at 47% 56%,#711ce64a,transparent 62%),radial-gradient(ellipse at 63% 60%,#01bfff30,transparent 60%);filter:hue-rotate(calc(var(--p)*65deg));opacity:calc(.55 + var(--p)*.45)}.signal{inset:50% auto auto 54%;width:140px;aspect-ratio:1;border-radius:50%;border:1px solid #75e7ff88;box-shadow:0 0 0 17px #5724c533,0 0 0 35px #a924b928,0 0 35px #a32fda70;transform:translate(-50%,-50%) scale(calc(.4 + var(--p)));opacity:0;transition:opacity .22s}.detected .signal{opacity:.8}.phone{width:auto;height:93%;aspect-ratio: .48;position:relative;display:flex;align-items:center;flex-direction:column;padding:13% 10px 10px;padding-top:clamp(46px,9svh,95px);border:6px solid #25252c;border-radius:clamp(24px,5vw,43px);box-shadow:0 0 0 1px #ffffff35,0 22px 50px #000b,0 0 34px #8634a732;background:radial-gradient(ellipse at 30% 0,#1f1437,#09090e 68%);transform:translateX(22%) rotateZ(calc(4deg - var(--p)*4deg));transition:background .25s}.detected .phone{background:radial-gradient(ellipse at 50% 15%,#293b86,#1b112f 61%,#090910)}.island{position:absolute;top:8px;width:40%;height:13px;border-radius:999px;background:#030304}.phone time{font-size:clamp(1.38rem,4.7vw,2.6rem);font-weight:700;letter-spacing:-.06em}.phone small{font: .56rem/1.4 monospace;letter-spacing:.09em;color:#a29bae;text-align:center}.phone-content{position:absolute;inset:44% 8% 14%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:clamp(.66rem,2.5vw,1rem);text-align:center}.phone-content i{display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:#ffffff0b}.detected .phone-content i{color:#6bf7ff;box-shadow:0 0 20px #3fd9ff70}.phone .lock{position:absolute;bottom:9px}#notification{color:#ccd7ff;font-size:.67em}
+.tap-card,.preview{border:1px solid #ffffff30;background:linear-gradient(146deg,#282831,#0c0c11 47%,#161622);box-shadow:inset 0 0 22px #ffffff09,0 16px 35px #0009;color:#f4f3fb}.tap-card{position:absolute;left:50%;top:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:clamp(107px,34%,214px);aspect-ratio:1.57;border-radius:12px;transform:translate(-50%,-50%) rotate(-9deg);pointer-events:none}.tap-card i{font-size:clamp(20px,6vw,42px)}.tap-card strong,.preview span{font:700 clamp(.57rem,2.4vw,.82rem) monospace;letter-spacing:.2em}.ticker{overflow:hidden;border-block:1px solid var(--line);padding:19px 0;mask-image:linear-gradient(90deg,transparent,black 8% 92%,transparent)}.ticker div{display:flex;width:max-content;transform:translateX(var(--ticker,0px))}.ticker span{color:#bbb;white-space:nowrap;letter-spacing:.2em;font: .74rem monospace}.ticker b{color:#23cbe8;margin:0 23px}
+.section{padding:77px 0;border-bottom:1px solid var(--line);scroll-margin-top:62px}.section h2{max-width:950px}.section p{max-width:690px}.tiles{display:grid;gap:15px;margin-top:46px}.tile{display:block;padding:24px;border:1px solid var(--line);background:#ffffff01;transition:border-color .22s,background-color .22s,transform .22s}.tile:hover,.tile:focus-within{border-color:color-mix(in srgb,var(--accent,#9cc4ee) 50%,transparent);background:#ffffff05;transform:translateY(-2px)}.tile-icon{color:var(--accent,#b9b9c3);width:46px;height:46px;font-size:17px;margin-bottom:25px}.tile p{margin-top:12px}.tile-link{display:inline-block;margin-top:24px;font-size:.75rem;letter-spacing:.2em;color:#b3b1ba}.use-tiles .tile{display:flex;align-items:flex-start;gap:16px}.use-tiles i{margin:0}.use-tiles h3,.extras h3{font-size:1.04rem}.steps{counter-reset:steps;position:relative;display:grid;gap:37px;list-style:none;padding:0;margin-top:48px}.steps:before{content:"";position:absolute;inset:0 auto 10px 26px;width:1px;background:linear-gradient(#06d8ff,#aa35ff,#f212a6,transparent)}.steps li{position:relative;counter-increment:steps;padding:4px 0 0 66px;min-height:68px}.steps li:before{content:"0" counter(steps);position:absolute;left:0;top:0;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:#0c0b11;font:.78rem monospace;letter-spacing:.15em;color:#bebbc7}.steps p{margin-top:12px}
+.config-layout{display:grid;gap:32px;margin-top:44px}.config{--glow:#00d9ec;--edge:#4869fa;min-width:0;background:radial-gradient(ellipse at 50% 25%,color-mix(in srgb,var(--glow) 17%,transparent),transparent 48%),#0e0e10;border:1px solid var(--line);border-radius:25px;padding:20px}.config-head,legend,.config label{font:.72rem monospace;text-transform:uppercase;letter-spacing:.19em;color:#b0afbc}.config-head{display:flex;justify-content:space-between;align-items:center}.config-head span:last-child{border:1px solid var(--line);border-radius:999px;padding:4px 8px}.preview{display:grid;place-items:center;width:min(100%,235px);aspect-ratio:1.58;margin:27px auto 17px;border-radius:19px;background:linear-gradient(142deg,color-mix(in srgb,var(--glow) 35%,#0b0b13),#0a0a11 53%,color-mix(in srgb,var(--edge) 36%,#0b0b13));box-shadow:0 0 48px color-mix(in srgb,var(--glow) 21%,transparent);transition:box-shadow .25s}.preview div{display:grid;gap:9px;justify-items:center}.preview i{font-size:27px}.target-preview{display:flex;justify-content:center;align-items:center;gap:10px;margin-bottom:22px}.target-preview small{display:block;color:#aaa;margin-top:3px}.config fieldset{border:0;padding:0;margin:0 0 20px;min-width:0}.choices{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}.choices button{min-height:38px}.choices button[aria-pressed=true]{border-color:#ffffff9e;background:#ffffff19;color:#fff}.choices button.swatch{width:39px;height:39px;padding:0;background:var(--swatch)}.swatch[aria-pressed=true]{outline:1px solid #fff;outline-offset:2px}.config label{display:block;margin-bottom:9px}.config input,.message-preview{width:100%;min-height:45px;border:1px solid var(--line);border-radius:13px;background:#08080ac0;padding:11px 13px;color:#eee}.config .message-preview{margin:12px 0;color:var(--muted);overflow-wrap:anywhere;font-size:.9rem}.config .button{width:100%;margin-top:6px}.extras{margin:0}.extras .tile{border-radius:18px;background:#0d0d0f;padding:20px}.extras .tile-icon{border-radius:50%;margin-bottom:16px;width:38px;height:38px}
+.faq{max-width:900px;border:1px solid var(--line);border-radius:25px;overflow:hidden;background:#0e0e0f;margin-top:42px}.faq canvas{display:block;width:100%;height:clamp(145px,33vw,275px);object-fit:cover;background:radial-gradient(ellipse at center,#201528,transparent 74%),#080809}.questions{padding:8px}.questions details{border-bottom:1px solid var(--line)}.questions details:last-child{border-bottom:0}.questions details[open]{border:1px solid var(--line);border-radius:17px;background:#ffffff0e}.questions summary{display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;list-style:none;padding:17px 13px;font-weight:650}.questions summary::-webkit-details-marker{display:none}.questions summary:after{content:"+";font-size:1.5rem;font-weight:400}.questions details[open] summary:after{content:"−"}.questions p{padding:0 13px 17px}.contact{position:relative;text-align:center;isolation:isolate;overflow:hidden}.contact:before{content:"";position:absolute;inset:24% 0;z-index:-1;transform:skewY(8deg);background:linear-gradient(180deg,transparent 49%,#6bd4ff1a 50%,#c827e722 52%,transparent 57%),radial-gradient(ellipse at 80% 50%,#ff9c1421,transparent 57%),radial-gradient(ellipse at 13% 50%,#00dbfb1a,transparent 53%);filter:blur(7px)}.contact h2,.contact p{margin-inline:auto}.contact .button{margin-top:28px}.contact-note{margin-top:22px;font-size:.68rem}footer{background:#0a0a0d}footer p{margin-top:19px}.footer-links{display:grid;gap:14px;margin:28px 0}.footer-links i{margin-right:8px}.copyright{margin-top:42px;padding-top:24px;border-top:1px solid var(--line)}
+@media(max-width:380px){.wrap{width:calc(100% - 34px)}.nav{padding-left:8px;gap:6px}.brand{gap:6px}.intro{gap:38px}.demo p{font-size:.9rem}.chips{margin:8px 0}.scene{min-height:198px}.actions .button{padding-inline:16px}}@media(max-height:650px) and (max-width:760px){.demo{align-content:start}.scene{height:33svh;min-height:170px}.demo p{font-size:.86rem}.demo h2{font-size:1.55rem}.chips{margin-block:7px}.phone{padding-top:29px}.phone-content i{width:28px;height:28px}}@media(min-width:760px){.demo{grid-template-columns:1fr 1fr;align-items:center}.scene{height:min(62svh,490px)}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.use-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.config-layout{grid-template-columns:1fr 1.15fr;align-items:start}.section{padding:105px 0}.section p,.hero-copy p,.demo p{font-size:1.13rem}.intro{padding:123px 0 76px}.nav-cta{margin-left:auto}}@media(min-width:960px){.nav{padding:10px 16px}.toggle{display:none}.nav nav,.nav nav.open{display:flex;position:static;margin:auto;background:none;padding:0;border:0}.nav-cta{margin-left:0}.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.steps:before{inset:26px 0 auto;height:1px;width:100%;background:linear-gradient(90deg,#06d8ff,#aa35ff,#f212a6,transparent)}.steps li{padding:70px 10px 0 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.ticker div{transform:none}.tap-card{will-change:auto}} 
+.scene{grid-template-rows:minmax(0,1fr);min-height:0}.phone{min-height:0;max-height:100%}.phone #local-date{text-transform:uppercase;max-width:94%;line-height:1.45}.hero{padding-bottom:clamp(80px,11svh,140px)}.ticker{padding-block:clamp(20px,3vw,34px)}.ticker div{animation:ticker-loop 34s linear infinite;transform:none}@keyframes ticker-loop{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}.ticker div{transform:none}}
+
+.chamber {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 34%, #14131a, #0c0c10 45%, #080808 85%);
+}
+.chamber::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDQwIDc2MCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggc3Ryb2tlPSIjOTk5NmFiIiBzdHJva2Utd2lkdGg9Ii44NSIgZD0iTTYwMC4zIDE2MS41TDgzOS43IDE2MS41TDgzOS43IDQwMC45TDYwMC4zIDQwMC45WiBNNTUyLjggMTE0LjBMODg3LjIgMTE0LjBMODg3LjIgNDQ4LjRMNTUyLjggNDQ4LjRaIE00NzguMCAzOS4yTDk2Mi4wIDM5LjJMOTYyLjAgNTIzLjJMNDc4LjAgNTIzLjJaIE0zNTAuNCAtODguNEwxMDg5LjYgLTg4LjRMMTA4OS42IDY1MC44TDM1MC40IDY1MC44WiBNOTUuMiAtMzQzLjZMMTM0NC44IC0zNDMuNkwxMzQ0LjggOTA2LjBMOTUuMiA5MDYuMFogTS0zMzYuMCAtNzc0LjhMMTc3Ni4wIC03NzQuOEwxNzc2LjAgMTMzNy4yTC0zMzYuMCAxMzM3LjJaIE0tNjg4LjAgLTExMjYuOEw2NjguMSAyMjkuMyBNLTIxOC43IC0xMTI2LjhMNjg1LjQgMjI5LjMgTTI1MC43IC0xMTI2LjhMNzAyLjcgMjI5LjMgTTcyMC4wIC0xMTI2LjhMNzIwLjAgMjI5LjMgTTExODkuMyAtMTEyNi44TDczNy4zIDIyOS4zIE0xNjU4LjcgLTExMjYuOEw3NTQuNiAyMjkuMyBNMjEyOC4wIC0xMTI2LjhMNzcxLjkgMjI5LjMgTTIxMjguMCAtNjU3LjVMNzcxLjkgMjQ2LjYgTTIxMjguMCAtMTg4LjFMNzcxLjkgMjYzLjkgTTIxMjguMCAyODEuMkw3NzEuOSAyODEuMiBNMjEyOC4wIDc1MC41TDc3MS45IDI5OC41IE0yMTI4LjAgMTIxOS45TDc3MS45IDMxNS44IE0yMTI4LjAgMTY4OS4yTDc3MS45IDMzMy4xIE0xNjU4LjcgMTY4OS4yTDc1NC42IDMzMy4xIE0xMTg5LjMgMTY4OS4yTDczNy4zIDMzMy4xIE03MjAuMCAxNjg5LjJMNzIwLjAgMzMzLjEgTTI1MC43IDE2ODkuMkw3MDIuNyAzMzMuMSBNLTIxOC43IDE2ODkuMkw2ODUuNCAzMzMuMSBNLTY4OC4wIDE2ODkuMkw2NjguMSAzMzMuMSBNLTY4OC4wIDEyMTkuOUw2NjguMSAzMTUuOCBNLTY4OC4wIDc1MC41TDY2OC4xIDI5OC41IE0tNjg4LjAgMjgxLjJMNjY4LjEgMjgxLjIgTS02ODguMCAtMTg4LjFMNjY4LjEgMjYzLjkgTS02ODguMCAtNjU3LjVMNjY4LjEgMjQ2LjYiLz48cGF0aCBzdHJva2U9IiNiNGFkYzgiIGQ9Ik02MzIuMCAxOTMuMkw4MDguMCAxOTMuMkw4MDguMCAzNjkuMkw2MzIuMCAzNjkuMlogTTY2OC4xIDIyOS4zTDc3MS45IDIyOS4zTDc3MS45IDMzMy4xTDY2OC4xIDMzMy4xWiBNNjMyLjAgMTkzLjJMNjY4LjEgMjI5LjMgTTgwOC4wIDE5My4yTDc3MS45IDIyOS4zIE04MDguMCAzNjkuMkw3NzEuOSAzMzMuMSBNNjMyLjAgMzY5LjJMNjY4LjEgMzMzLjEiLz48L3N2Zz4K") center / 100% 100% no-repeat;
+  opacity: .135;
+  mask-image: linear-gradient(to bottom, #0008, #000 25%, #000e 55%, transparent 100%);
+}
+@media (max-width: 759px) {
+  .chamber::before { background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzOTAgNzA0IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBzdHJva2U9IiM5OTk2YWIiIHN0cm9rZS13aWR0aD0iLjg1IiBkPSJNMTM1LjIgMjAwLjZMMjU0LjggMjAwLjZMMjU0LjggMzIwLjNMMTM1LjIgMzIwLjNaIE0xMTEuNCAxNzYuOUwyNzguNiAxNzYuOUwyNzguNiAzNDQuMUwxMTEuNCAzNDQuMVogTTc0LjAgMTM5LjVMMzE2LjAgMTM5LjVMMzE2LjAgMzgxLjVMNzQuMCAzODEuNVogTTEwLjIgNzUuN0wzNzkuOCA3NS43TDM3OS44IDQ0NS4zTDEwLjIgNDQ1LjNaIE0tMTE3LjQgLTUxLjlMNTA3LjQgLTUxLjlMNTA3LjQgNTcyLjlMLTExNy40IDU3Mi45WiBNLTMzMy4wIC0yNjcuNUw3MjMuMCAtMjY3LjVMNzIzLjAgNzg4LjVMLTMzMy4wIDc4OC41WiBNLTUwOS4wIC00NDMuNUwxNjkuMCAyMzQuNSBNLTE1Ny4wIC00NDMuNUwxODIuMCAyMzQuNSBNMTk1LjAgLTQ0My41TDE5NS4wIDIzNC41IE01NDcuMCAtNDQzLjVMMjA4LjAgMjM0LjUgTTg5OS4wIC00NDMuNUwyMjEuMCAyMzQuNSBNODk5LjAgLTkxLjVMMjIxLjAgMjQ3LjUgTTg5OS4wIDI2MC41TDIyMS4wIDI2MC41IE04OTkuMCA2MTIuNUwyMjEuMCAyNzMuNSBNODk5LjAgOTY0LjVMMjIxLjAgMjg2LjQgTTU0Ny4wIDk2NC41TDIwOC4wIDI4Ni40IE0xOTUuMCA5NjQuNUwxOTUuMCAyODYuNCBNLTE1Ny4wIDk2NC41TDE4Mi4wIDI4Ni40IE0tNTA5LjAgOTY0LjVMMTY5LjAgMjg2LjQgTS01MDkuMCA2MTIuNUwxNjkuMCAyNzMuNSBNLTUwOS4wIDI2MC41TDE2OS4wIDI2MC41IE0tNTA5LjAgLTkxLjVMMTY5LjAgMjQ3LjUiLz48cGF0aCBzdHJva2U9IiNiNGFkYzgiIGQ9Ik0xNTEuMCAyMTYuNUwyMzkuMCAyMTYuNUwyMzkuMCAzMDQuNUwxNTEuMCAzMDQuNVogTTE2OS4wIDIzNC41TDIyMS4wIDIzNC41TDIyMS4wIDI4Ni40TDE2OS4wIDI4Ni40WiBNMTUxLjAgMjE2LjVMMTY5LjAgMjM0LjUgTTIzOS4wIDIxNi41TDIyMS4wIDIzNC41IE0yMzkuMCAzMDQuNUwyMjEuMCAyODYuNCBNMTUxLjAgMzA0LjVMMTY5LjAgMjg2LjQiLz48L3N2Zz4K"); }
+}
+.phone-shell {
+  position:relative; height:94%; aspect-ratio: 0.477; min-height:0;
+  border-radius:19% / 9%; padding:3px;
+  background:linear-gradient(108deg,#929399,#272830 12%,#6c6e78 30%,#212127 67%,#898a93 93%,#292a30);
+  box-shadow:inset 0 0 0 1px #b6b5bd80,2px 2px 0 #222228,0 18px 40px #0009;
+  transform:translateX(calc(48% - var(--p)*40%)) rotate(calc(3deg - var(--p)*3deg));
+  z-index:1;container-type:inline-size;
+}
+.side-keys,.side-keys::before,.side-keys::after{position:absolute;width:2px;background:#6e6d76;border-radius:2px;content:""}
+.side-keys{left:-2px;top:27%;height:8%}.side-keys::before{left:0;top:130%;height:100%}.side-keys::after{position:absolute;left:calc(100cqw + 8px);top:100%;height:150%}
+.glass{position:relative;overflow:hidden;width:100%;height:100%;border:3px solid #08080b;border-radius:18% / 8.5%;color:white;
+background:radial-gradient(ellipse at 104% 68%,#140b2b 0 31%,#9b5ead 32%,#43285f 34%,transparent 49%),radial-gradient(ellipse at -16% 35%,#25264f 0 34%,#778de2 35%,#484077 38%,transparent 56%),linear-gradient(145deg,#201d36,#3d3668 38%,#151320 72%);}
+.lens{position:absolute;top:3%;left:35%;width:30%;height:4%;border-radius:100px;background:#050507;z-index:1}
+.lens:after{content:"";position:absolute;right:10%;top:28%;height:40%;aspect-ratio:1;border-radius:50%;background:#212234}
+.system-icons{position:absolute;right:7%;top:3.8%;display:flex;gap:3px;align-items:center;font-size:4cqw}.system-icons span{width:6cqw;height:2.8cqw;border:1px solid #ddd;border-radius:2px;background:#ddd;background-clip:content-box;padding:1px}
+.lock-screen,.unlocked-screen{position:absolute;inset:0;display:flex;align-items:center;flex-direction:column;text-align:center}
+.glass [hidden]{display:none}.lock-screen{padding-top:18%}.padlock{width:7cqw;height:7cqw;margin-bottom:4cqw}.lock-screen small{font-size:5.4cqw;font-weight:550}.lock-screen small:first-letter{text-transform:uppercase}.lock-screen time{font-size:23cqw;font-weight:600;line-height:1.06;letter-spacing:-.075em;font-variant-numeric:tabular-nums}
+.nfc-note{position:absolute;bottom:12%;left:5%;right:5%;border:1px solid #ffffff28;border-radius:12px;background:#171522dd;display:flex;gap:4px;justify-content:center;align-items:center;padding:7% 2%;font-size:6cqw}.detected .nfc-note{background:#292039}
+.home-bar{position:absolute;bottom:2%;left:34%;width:32%;height:1%;border-radius:9px;background:#f5f5f8}
+.unlocked-screen{justify-content:center;gap:3cqw;background:radial-gradient(ellipse at 20% 5%,#473248,transparent 62%),#151219}.ig-mark{font-size:18cqw;display:grid;place-items:center;width:30cqw;height:30cqw;border-radius:28%;background:linear-gradient(155deg,#7049cb,#c42a86 56%,#ff9957);margin-bottom:4cqw}
+.unlocked-screen small{font:500 4.3cqw monospace;letter-spacing:.18em;color:#d9ccd9}.unlocked-screen strong{font-size:10cqw;letter-spacing:-.05em}.unlocked-screen span{font-size:6cqw;color:#c7bcca}.unlocked-screen a{margin-top:4cqw;background:#faf6fa;color:#271d2a;border-radius:30px;padding:0 9cqw;min-height:44px;display:grid;place-items:center;font-size:max(12px,6cqw);font-weight:650}
+.system-icons{z-index:1}
+
+.scene { overflow:clip; }
+.scene .tap-card { left:24%; top:46%; width:clamp(88px,29%,175px); }
+.chips,#choices {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:8px;
+  max-width:480px;
+}
+.chips li,#choices button {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:5px;
+  min-height:38px;
+  padding:5px 6px;
+  text-align:center;
+  line-height:1.15;
+}
+.chips i { display:inline-flex; align-items:center; margin:0; }
+@media(max-width:380px) {
+  .chips li { font-size:.76rem; }
+  .chips,#choices { gap:5px; }
+}
+</style>
+</head>
+<body>
+<header class="nav"><a href="#top" class="brand"><i data-icon="nfc"></i><span>DARK<br>TAP</span></a><nav id="menu" aria-label="Navegação"><a href="#demonstracao">Demonstração</a><a href="#possibilidades">Possibilidades</a><a href="#como-funciona">Como funciona</a><a href="#faq">Dúvidas</a></nav><a class="button primary nav-cta" href="#personalizacao">Configurar meu NFC</a><button class="toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><i data-icon="menu"></i></button></header>
+<main id="top">
+<section class="hero">
+
+<div class="chamber"><div class="intro wrap">
+<div class="spec"><div class="eyebrow">NFC configurado sob medida</div><p>Dark Tap · by Dark School</p></div>
+<div class="hero-copy"><h1>Encoste. Ative.<br><em class="warm">Conecte.</em></h1><p>Transforme um simples toque em acesso direto às suas avaliações no Google, Instagram, WhatsApp, Wi-Fi, cardápio ou portfólio.</p><div class="actions"><a class="button primary" href="#personalizacao">Configurar meu NFC <span>↗</span></a><a class="button" href="#demonstracao">Ver demonstração</a></div></div>
+</div>
+</div>
+<div id="demonstracao" class="demo-track">
+<div class="demo wrap">
+<div class="demo-copy"><div class="eyebrow">Demonstração</div><h2>Encoste. A tela acende.<br><em>O destino abre.</em></h2><p>Um toque leva seu cliente às avaliações no Google ou a outro destino que você escolher.</p><ul class="chips" id="demo-chips"></ul><div class="eyebrow scroll-hint">Role para aproximar o celular do cartão</div></div>
+<div class="scene" aria-label="Simulação de aproximação NFC">
+<div class="aura"></div><div class="signal"></div>
+<div class="phone-shell">
+<div class="side-keys" aria-hidden="true"></div>
+<div class="glass">
+<div class="lens" aria-hidden="true"></div>
+<div class="system-icons" aria-hidden="true"><i data-icon="wifi"></i><span></span></div>
+<div id="lock-screen" class="lock-screen">
+<svg class="padlock" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 10V7a4 4 0 0 1 8 0v3"/><rect x="5" y="10" width="14" height="11" rx="3"/></svg>
+<small id="local-date"></small><time id="local-time"></time>
+<div class="nfc-note"><i data-icon="nfc"></i><span id="phone-state">Aproxime o celular</span></div>
+</div>
+<div id="unlocked-screen" class="unlocked-screen" hidden>
+<div class="ig-mark"><i data-icon="insta"></i></div>
+<small>INSTAGRAM</small><strong>Alex Designer</strong><span>@alexdes1gner_</span>
+<a href="https://www.instagram.com/alexdes1gner_/" target="_blank" rel="noopener">Abrir perfil</a>
+</div><div class="home-bar" aria-hidden="true"></div></div></div>
+<div class="tap-card"><i data-icon="eye"></i><strong>DARK TAP</strong></div>
+</div></div></div>
+</section>
+<div class="ticker" aria-label="Destinos disponíveis"><div id="ticker-content"></div></div>
+<section id="possibilidades" class="section"><div class="wrap"><div class="eyebrow">Um toque, uma ação</div><h2>O destino é o que você <em>decidir</em>.</h2><p>Cada Dark Tap é configurado para a ação que você escolher.</p><div class="tiles" id="destinations"></div></div></section>
+<section class="section"><div class="wrap"><div class="eyebrow">Feito para o seu negócio</div><h2>Onde tem gente chegando, o Dark Tap <em class="warm">trabalha</em>.</h2><div class="tiles use-tiles" id="uses"></div></div></section>
+<section id="como-funciona" class="section"><div class="wrap"><div class="eyebrow">Como funciona</div><h2>Três passos entre a ideia e o <em class="warm">primeiro toque</em>.</h2><ol class="steps"><li><h3>Você envia sua ideia</h3><p>Conte o que quer ativar e envie a identidade da sua marca.</p></li><li><h3>Alex configura seu Dark Tap</h3><p>Você aprova a arte, a mensagem e o destino antes da gravação do cartão.</p></li><li><h3>Seu cliente encosta e acessa</h3><p>Ao aproximar um celular compatível, o cliente pode abrir o destino configurado.</p></li></ol></div></section>
+<section id="personalizacao" class="section"><div class="wrap"><div class="eyebrow">Personalização</div><h2>Seu NFC, do seu <em>jeito</em>.</h2><div class="config-layout">
+<div class="config"><div class="config-head"><span>Configurador</span><span>Prévia</span></div><div class="preview"><div><i data-icon="eye"></i><span>DARK TAP</span></div></div><div class="target-preview" aria-live="polite"><i id="target-icon"></i><div><strong id="target-title"></strong><small id="target-example"></small></div></div>
+<fieldset><legend>Destino</legend><div class="choices" id="choices"></div></fieldset><fieldset><legend>Aura</legend><div class="choices" id="colors"></div></fieldset>
+<label for="message">Mensagem de WhatsApp</label><input id="message" maxlength="220" value="Olá! Vim pelo Dark Tap e quero agendar."><p class="message-preview">Prévia: <span id="message-preview"></span></p><a class="button primary" id="send" href="#contato">Configurar meu NFC ↗</a></div><div class="tiles extras" id="extras"></div></div></div></section>
+<section id="faq" class="section"><div class="wrap"><div class="eyebrow">Perguntas frequentes</div><h2>Tudo o que você quer saber <em>antes do primeiro toque</em>.</h2><div class="faq"><canvas id="waves" width="1000" height="300" aria-hidden="true"></canvas><div class="questions">
+<details name="faq" open><summary>Como funciona a personalização?</summary><p>Você conta o que quer ativar e envia a identidade da sua marca. Alex define o destino com você, prepara a arte e envia uma prévia para aprovação antes da gravação do chip.</p></details>
+<details name="faq"><summary>Qual é o prazo de entrega?</summary><p>O prazo depende da arte, da configuração e do envio. Você confirma a data com Alex pelo WhatsApp.</p></details>
+<details name="faq"><summary>O NFC é compatível com quais celulares?</summary><p>Funciona em celulares com leitura de NFC habilitada. Para aparelhos sem NFC, você pode solicitar um QR Code de apoio.</p></details>
+</div></div></div></section>
+<section id="contato" class="section contact"><div class="wrap"><div class="eyebrow">Configuração sob medida</div><h2>Seu próximo cliente está a um toque de distância.</h2><p>Conte o que você quer ativar. A configuração é feita sob medida para sua marca, do destino à arte do cartão.</p><a class="button primary wa" href="https://wa.me/5511940877072"><i data-icon="chat"></i> Falar com Alex no WhatsApp</a><div class="eyebrow contact-note">Atendimento direto no WhatsApp Business</div></div></section>
+</main>
+<footer class="section"><div class="wrap"><a href="#top" class="brand"><i data-icon="nfc"></i>DARK TAP</a><p>by Dark School<br>NFC configurado sob medida.</p><div class="footer-links"><a class="wa" href="https://wa.me/5511940877072"><i data-icon="chat"></i> WhatsApp</a><a href="https://www.instagram.com/"><i data-icon="insta"></i> Instagram</a><a href="#top" class="eyebrow">Voltar ao topo</a></div><a href="#personalizacao" class="button">Configurar meu NFC</a><div class="copyright eyebrow">© 2026 Dark Tap · by Dark School</div></div></footer>
+<script>const icons = {
+  nfc: '<path d="M8 9a7 7 0 0 1 0 6m4-9a12 12 0 0 1 0 12m4-15a17 17 0 0 1 0 18"/>',
+  eye: '<path d="M12 3 22 20H2L12 3Z"/><path d="M6.5 14s2-3 5.5-3 5.5 3 5.5 3-2 3-5.5 3-5.5-3-5.5-3Z"/><circle cx="12" cy="14" r="1.2"/>',
+  insta: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>',
+  chat: '<path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5Z"/>',
+  wifi: '<path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0m-11 4a6 6 0 0 1 8 0m-4 4h.01"/>',
+  star: '<path d="m12 2 3 6 7 .9-5 5 1.2 7.1-6.2-3.4L5.8 21 7 14 2 9l7-.9Z"/>',
+  grid: '<path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/>',
+  menu: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+  food: '<path d="M4 4v6a3 3 0 0 0 6 0V4M7 4v17m12-17c-3 2-4 5-4 9h4m0-9v17"/>',
+  scissors: '<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8 8 13 13M8 16 21 3"/>',
+  camera: '<path d="M8 6l2-3h4l2 3h4l1 2v11H3V8l1-2Z"/><circle cx="12" cy="12" r="4"/>',
+  shop: '<path d="M3 10l2-6h14l2 6v3H3zm2 3v8h14v-8m-9 8v-5h4v5"/>',
+  building: '<path d="M6 21V3h12v18M3 21h18M10 7h4m-4 4h4m-4 4h4"/>',
+  person: '<circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+  link: '<path d="M9 15H6a4 4 0 0 1 0-8h4m4 0h4a4 4 0 0 1 0 8h-4m-6-4h8"/>',
+  palette: '<path d="M12 3a9 9 0 1 0 0 18h2a1.6 1.6 0 0 0 1-3c-1-1 0-2 2-2h2a2 2 0 0 0 2-2A9 9 0 0 0 12 3ZM7 12h.01M9 8h.01m5-1h.01m3 4h.01"/>',
+  qr: '<path d="M3 3h6v6H3zm12 0h6v6h-6zM3 15h6v6H3zm12 0h3v3m3 0v3m-6 0h3"/>',
+  refresh: '<path d="M20 4v6h-6M4 20v-6h6m10-4A8 8 0 0 0 6 6m-2 8a8 8 0 0 0 14 4"/>'
+};
+const svg = (name) => '<svg viewBox="0 0 24 24" aria-hidden="true">' + icons[name] + '</svg>';
+const get = (id) => document.getElementById(id);
+const group = [
+  {name:'Google', chip:'Google Reviews', icon:'star', example:'Avalie a empresa', color:'#ffc844', title:'Avaliações', copy:'Leve o cliente direto à página de avaliação da sua empresa no Google.'},
+  {name:'Instagram', icon:'insta', example:'@seuperfil', color:'#ee53df', title:'Redes sociais', copy:'Abra seu Instagram ou TikTok direto no perfil certo.'},
+  {name:'WhatsApp', icon:'chat', example:'Mensagem pronta para enviar', color:'#36db8d', title:'Atendimento', copy:'Abra uma conversa no WhatsApp com a mensagem pronta para o cliente enviar.'},
+  {name:'Cardápio', icon:'food', example:'Cardápio digital'},
+  {name:'Wi-Fi', icon:'wifi', example:'Rede de visitantes', color:'#32d8ed', title:'Wi-Fi', copy:'Compartilhe o acesso da rede com clientes e visitantes.'},
+  {name:'Portfólio', icon:'grid', example:'Seus projetos e links'}
+];
+const uses = [
+  ['Salões e barbearias','Convide a cliente a avaliar no Google ao fim do atendimento.','scissors','#ef4cdd'],
+  ['Restaurantes e cafés','Cardápio digital na mesa, ao alcance de um toque.','food','#ffa540'],
+  ['Eventos e creators','Compartilhe seu portfólio e seus links durante a conversa.','camera','#40d6eb'],
+  ['Lojas e atendimento','Avaliações, catálogo ou suporte no balcão.','shop','#35d883'],
+  ['Imobiliárias e consultores','Ficha do imóvel e contato direto na visita.','building','#a278ff'],
+  ['Marcas pessoais','Seu contato e seus projetos em um cartão de visitas.','person','#ffc837']
+];
+const extras = [
+  ['Link de destino','Instagram, WhatsApp, cardápio, Wi-Fi, avaliações ou sua página.','link'],
+  ['Arte e identidade','Acabamento e visual alinhados à sua marca.','palette'],
+  ['Mensagem de WhatsApp','A conversa começa com o texto já escrito.','chat'],
+  ['Página exclusiva','Uma mini página só sua, com tudo em um lugar.','grid'],
+  ['QR Code de apoio','Uma opção para quem prefere apontar a câmera.','qr'],
+  ['Atualização de links','Consulte opções de atualização de destino ao configurar o cartão.','refresh']
+];
+document.querySelectorAll('[data-icon]').forEach((node) => { node.innerHTML = svg(node.dataset.icon); });
+get('demo-chips').innerHTML = group.map((item) => '<li><i>' + svg(item.icon) + '</i>' + (item.chip || item.name) + '</li>').join('');
+const ticker = [...group.map((item) => item.chip || item.name), 'Eventos', 'Links personalizados'];
+get('ticker-content').innerHTML = [...ticker, ...ticker].map((name) => '<span>' + name.toUpperCase() + '<b aria-hidden="true">●</b></span>').join('');
+function tile(title, copy, icon, color, link = '') {
+  return '<article class="tile" style="--accent:' + (color || '#b9b9c3') + '"><i class="tile-icon">' + svg(icon) + '</i><div><h3>' + title + '</h3><p>' + copy + '</p>' + link + '</div></article>';
+}
+get('destinations').innerHTML = group.filter((item) => item.title).map((item) => tile(item.title, item.copy, item.icon, item.color, '<a href="#personalizacao" data-target="' + item.name + '" class="tile-link" aria-label="Configurar ' + item.name + '">CONFIGURAR ↗</a>')).join('');
+get('uses').innerHTML = uses.map((item) => tile(...item)).join('');
+get('extras').innerHTML = extras.map((item) => tile(...item)).join('');
+const colors = [
+  ['Ciano','#11dbef','#377dff'], ['Violeta','#8c36fc','#e100ee'], ['Magenta','#fb19ac','#ff6546'], ['Âmbar','#ffc228','#fa7c12']
+];
+get('choices').innerHTML = group.map((item) => '<button type="button" aria-pressed="false">' + item.name + '</button>').join('');
+get('colors').innerHTML = colors.map(([name, start, end], index) => '<button type="button" class="swatch" aria-label="' + name + '" aria-pressed="' + (index === 0) + '" style="--swatch:linear-gradient(135deg,' + start + ',' + end + ')"></button>').join('');
+const config = document.querySelector('.config');
+const message = get('message');
+const whatsapp = 'https://wa.me/5511940877072?text=';
+let destination = group[0];
+let color = colors[0];
+function updateConfig() {
+  const text = message.value.trim();
+  get('target-icon').innerHTML = svg(destination.icon);
+  get('target-title').textContent = destination.name;
+  get('target-example').textContent = destination.example;
+  get('message-preview').textContent = text || 'Sem mensagem personalizada.';
+  get('send').href = whatsapp + encodeURIComponent('Olá, Alex! Quero configurar meu Dark Tap. Destino: ' + destination.name + '. Aura: ' + color[0] + '.' + (destination.name === 'WhatsApp' && text ? ' Mensagem para o cartão: ' + text : ''));
+}
+function chooseDestination(name) {
+  destination = group.find((item) => item.name === name);
+  [...get('choices').children].forEach((button) => button.setAttribute('aria-pressed', button.textContent === name));
+  updateConfig();
+}
+[...get('choices').children].forEach((button) => button.addEventListener('click', () => chooseDestination(button.textContent)));
+document.querySelectorAll('[data-target]').forEach((link) => link.addEventListener('click', () => chooseDestination(link.dataset.target)));
+[...get('colors').children].forEach((button, index, buttons) => button.addEventListener('click', () => {
+  color = colors[index];
+  buttons.forEach((item) => item.setAttribute('aria-pressed', item === button));
+  config.style.setProperty('--glow', color[1]);
+  config.style.setProperty('--edge', color[2]);
+  updateConfig();
+}));
+message.addEventListener('input', updateConfig);
+chooseDestination(destination.name);
+document.querySelectorAll('.wa').forEach((link) => { link.href = whatsapp + encodeURIComponent('Olá, Alex! Quero configurar um Dark Tap sob medida.'); });
+
+const toggle = document.querySelector('.toggle');
+const menu = get('menu');
+function showMenu(open) {
+  menu.classList.toggle('open', open);
+  toggle.setAttribute('aria-expanded', open);
+  toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+}
+toggle.addEventListener('click', () => showMenu(!menu.classList.contains('open')));
+menu.addEventListener('click', (event) => { if (event.target.closest('a')) showMenu(false); });
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && menu.classList.contains('open')) {
+    showMenu(false);
+    toggle.focus();
+  }
+});
+
+const track = get('demonstracao');
+const demo = track.querySelector('.demo');
+const scene = track.querySelector('.scene');
+const localClock = new Intl.DateTimeFormat('pt-BR', {hour:'2-digit', minute:'2-digit', hourCycle:'h23'});
+const localDate = new Intl.DateTimeFormat('pt-BR', {weekday:'long', day:'numeric', month:'long'});
+let clockTimer;
+function refreshClock() {
+  clearTimeout(clockTimer);
+  const now = new Date();
+  get('local-time').textContent = localClock.format(now);
+  get('local-time').dateTime = now.toISOString();
+  get('local-date').textContent = localDate.format(now);
+  clockTimer = setTimeout(refreshClock, 60000 - now.getSeconds() * 1000 - now.getMilliseconds());
+}
+refreshClock();
+document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshClock(); });
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+let pending = false;
+let screenState = 'locked';
+function renderScroll() {
+  pending = false;
+  const top = track.getBoundingClientRect().top;
+  const stickyTop = Number.parseFloat(getComputedStyle(demo).top);
+  const travel = Math.max(1, track.offsetHeight - demo.offsetHeight);
+  const progress = Math.min(1, Math.max(0, (stickyTop - top) / travel));
+  const state = progress >= .78 ? 'unlocked' : progress >= .46 ? 'detected' : 'locked';
+  scene.style.setProperty('--p', reduced.matches ? Number(state !== 'locked') : Math.min(1, progress / .48));
+  if (state !== screenState) {
+    screenState = state;
+    scene.classList.toggle('detected', state !== 'locked');
+    scene.classList.toggle('unlocked', state === 'unlocked');
+    get('lock-screen').hidden = state === 'unlocked';
+    get('unlocked-screen').hidden = state !== 'unlocked';
+    get('phone-state').textContent = state === 'locked' ? 'Aproxime o celular' : 'NFC detectado';
+  }
+  if (!reduced.matches) {
+    document.documentElement.style.setProperty('--gradient-position', (scrollY / 12 % 100) + '%');
+  }
+}
+function queueRender() {
+  if (!pending) {
+    pending = true;
+    requestAnimationFrame(renderScroll);
+  }
+}
+addEventListener('scroll', queueRender, {passive:true});
+addEventListener('resize', queueRender);
+reduced.addEventListener('change', queueRender);
+queueRender();
+
+const canvas = get('waves');
+const ctx = canvas.getContext('2d');
+if (ctx) {
+  const gradient = ctx.createLinearGradient(0,0,1000,0);
+  ['#16b7d7','#77cef1','#a773f1','#f269b0','#f6a15c'].forEach((color, index) => gradient.addColorStop(index / 4, color));
+  for (let line = 0; line < 52; line++) {
+    ctx.beginPath();
+    ctx.strokeStyle = gradient;
+    ctx.globalAlpha = .09 + line % 6 * .026;
+    for (let x = 0; x <= 1000; x += 5) {
+      const y = 146 + Math.sin(x / 102 + line / 17) * (26 + line * 1.2) + Math.cos(x / 165 - line / 15) * 31 + (line - 26) * 1.1;
+      if (x === 0) ctx.moveTo(x,y);
+      else ctx.lineTo(x,y);
+    }
+    ctx.stroke();
+  }
+  ctx.save();
+  ctx.translate(500,145);
+  ctx.rotate(-Math.PI / 4);
+  ctx.globalAlpha = .23;
+  ctx.fillStyle = '#a4a4c4';
+  for (let row = 0; row < 5; row++) {
+    for (let column = 0; column < 5; column++) {
+      ctx.beginPath();
+      ctx.roundRect(-65 + column * 26, -65 + row * 26, 20, 20, 5);
+      ctx.fill();
+    }
+  }
+  ctx.restore();
+}
+</script></body></html>
