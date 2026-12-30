@@ -8,3 +8,5 @@ Ao receber “Ativar Mega Brain”, execute esta rotina de retomada documentada:
 4. Mantenha referências cruzadas atualizadas. Credenciais, tokens, dados de clientes e arquivos sem autorização de compartilhamento ficam fora do Git.
 
 Use pt-BR por padrão, com escrita direta e específica. Preserve a assinatura aprovada em inglês. Use cases e números verificáveis. Confirme a aprovação do preview antes de publicar em produção. Veja os [prompts](agentes/prompts.md) para pesquisa, design e implementação.
+
+Para cada tarefa siga o [protocolo Mega Brain V2](memory/README.md) antes, durante e depois da execução.
